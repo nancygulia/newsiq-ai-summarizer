@@ -1,0 +1,147 @@
+.wrapper {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem 3rem;
+}
+
+/* Masthead */
+.masthead {
+  border-bottom: 2px solid #f0f0f0;
+  padding-bottom: 0.85rem;
+  margin-bottom: 1.25rem;
+}
+
+.logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.4rem;
+  font-weight: 900;
+  letter-spacing: -1px;
+  color: #f0f0f0;
+  display: flex;
+  align-items: baseline;
+  gap: 0.6rem;
+}
+
+.logoTag {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.78rem;
+  font-weight: 400;
+  color: #777;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  border-left: 1.5px solid #444;
+  padding-left: 0.6rem;
+}
+
+.tagline {
+  font-size: 0.75rem;
+  color: #555;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  margin-top: 0.25rem;
+}
+
+/* Tabs */
+.tabs {
+  display: flex;
+  border-bottom: 0.5px solid #222;
+  margin-bottom: 1.5rem;
+}
+
+.tab {
+  padding: 0.45rem 1.1rem;
+  font-size: 0.78rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  border: none;
+  background: none;
+  color: #555;
+  cursor: pointer;
+  border-bottom: 2.5px solid transparent;
+  margin-bottom: -1px;
+  font-family: 'DM Sans', sans-serif;
+  transition: all 0.15s;
+}
+
+.tab:hover:not(.activeTab) {
+  color: #aaa;
+}
+
+.activeTab {
+  color: #f0f0f0;
+  border-bottom-color: #f0f0f0;
+}
+
+/* Grid */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1rem;
+}
+
+/* Loading */
+.loading {
+  text-align: center;
+  padding: 3rem 1rem;
+  color: #666;
+  font-size: 0.85rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+}
+
+.spinner {
+  display: inline-block;
+  width: 16px;
+  height: 16px;
+  border: 2px solid #333;
+  border-top-color: #f0f0f0;
+  border-radius: 50%;
+  animation: spin 0.7s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+/* Error */
+.errorBox {
+  text-align: center;
+  padding: 2.5rem 1rem;
+  background: #111;
+  border: 0.5px solid #2a2a2a;
+  border-radius: 12px;
+  color: #888;
+  font-size: 0.85rem;
+}
+
+.retryBtn {
+  margin-top: 0.75rem;
+  padding: 0.35rem 0.9rem;
+  border: 0.5px solid #333;
+  border-radius: 8px;
+  background: none;
+  color: #f0f0f0;
+  cursor: pointer;
+  font-size: 0.78rem;
+  font-family: 'DM Sans', sans-serif;
+  transition: background 0.1s;
+}
+
+.retryBtn:hover {
+  background: #1a1a1a;
+}
+
+/* Footer */
+.footer {
+  margin-top: 3rem;
+  text-align: center;
+  font-size: 0.72rem;
+  color: #333;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  border-top: 0.5px solid #1a1a1a;
+  padding-top: 1.25rem;
+}
